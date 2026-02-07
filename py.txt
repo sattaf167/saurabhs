@@ -1,0 +1,6 @@
+set-excutionpolicy
+
+terraform init
+.\import.ps1
+
+terraform state list
